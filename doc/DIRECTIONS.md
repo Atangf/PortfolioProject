@@ -76,18 +76,18 @@ a few sentences per question would be ideal.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-<!-- TODO: discuss -->
+I definitely understand software development better. I spent a couple of weeks preparing for a technical interview a couple of weeks ago, and what we learned in class and in the portfolio project does indeed transfer to the real world. Understanding how different data structures work and which situations to use and being able to create your own class are important things to know to solve any LeetCode problem and succeed in any future tech job.
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-<!-- TODO: discuss -->
+Yes. While doing the portfolio project it made me realize that I didn't really know what each interface and class purpose in components because in projects we don't code the full thing from scratch. So by doing the portfolio project it helped close that gap. Also having to revisit how to make buttons and a view in java using java swing from software 1 to create the basketball use case helped close another gap I had in software development.
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-<!-- TODO: discuss -->
+I would say both. It's like math for me, math is fun when I know what I'm doing when solving a problem and it's not when I don't. So coding has become like that. When things click and I can create something fun it's cool but when I'm struggling to debug for a long time and learn new concepts it's hard.
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
@@ -95,25 +95,28 @@ a few sentences per question would be ideal.
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
 
-<!-- TODO: discuss -->
+I picked up being able to build an abstract class from scratch. Being able to build something that actually displays to the user instead of just the console. Specifically, using Java Swing's JButton, JLabel and Action Listoner. I also got better at writing contracts.
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-<!-- TODO: discuss -->
+-Designed and implemented a layered Java component (kernel interface, secondary abstract class, and concrete implementation) with all secondary methods written using only the kernel methods with JUnit testing
+-Built an abstract class from scratch
+-Developed a Swing GUI scoreboard using JFrame, JLabel, and JButton, with ActionListeners that update and refresh the display
+-Wrote design-by-contract documentation (@requires, @ensures, @updates) and Javadoc for every method
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-<!-- TODO: discuss -->
+No, I choose to create a scoreboard because I love sports. I played basketball and ran track in high school, so coding this was more fun. I know they use physical scoreboard machines at my high school and at AAU competitions, so I wanted to create a Java program to go with those machines to turn it digital to use online or on a phone, like the basketball game use. Even though the process was hard at some time I like the finished product so far.
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-<!-- TODO: discuss -->
+To continue my career trajectory I want to get an internship for the summer, participate in more hacakthons, do more personal project and get more involved on campus. I could contact some upperclassmen I know, professors and family members that are also in tech. I just joined MLT program so I could contact some poeple from there.
 
 ## Assignment Advice
 
