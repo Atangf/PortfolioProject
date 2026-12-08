@@ -63,7 +63,12 @@ public class Scoreboard1 extends ScoreboardSecondary {
      */
     @Override
     public final Scoreboard newInstance() {
-        return new Scoreboard1();
+        try {
+            return this.getClass().getConstructor().newInstance();
+        } catch (ReflectiveOperationException e) {
+            throw new AssertionError(
+                    "Cannot construct object of type " + this.getClass());
+        }
     }
 
     @Override

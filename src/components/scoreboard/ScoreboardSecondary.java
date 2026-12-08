@@ -71,14 +71,23 @@ public abstract class ScoreboardSecondary implements Scoreboard {
     public final boolean equals(Object obj) {
         boolean result = false;
         if (obj == this) {
-            result = true;
-        } else if (obj instanceof Scoreboard) {
+            return true;
+        }
+
+        if (obj == null) {
+            return false;
+        }
+
+        if (!(obj instanceof Scoreboard)) {
+            return false;
+        }
+
+        if (obj instanceof Scoreboard) {
             Scoreboard other = (Scoreboard) obj;
             result = this.homeScore() == other.homeScore()
                     && this.guestScore() == other.guestScore();
         }
         return result;
-
     }
 
     @Override

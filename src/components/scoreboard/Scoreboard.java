@@ -4,7 +4,6 @@ package components.scoreboard;
  * Scoreboard component for a two team game. Extends {@code ScoreboardKernal}
  * with secondary methods that are implemented using only the kernel methods.
  *
- * @mmathdefinitions Scoreboard is modeled by (home: integer, guest: integer)
  * @requires home >= 0 and guest >= 0
  * @ensures <pre>
  * intially this = (0, 0)
